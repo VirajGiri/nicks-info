@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicksinfo - About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#004aad',
+                        brandDarkBlue: '#00337c',
+                        brandGreen: '#10b981',
+                        brandLightGreen: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <header class="w-full">
+        <div class="bg-slate-900 text-white text-xs py-2 px-4 md:px-12 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                <span class="flex items-center gap-1">📞 +91 98765 43210</span>
+                <span class="flex items-center gap-1">✉️ support@nicksinfo.com</span>
+                <span class="flex items-center gap-1">🕒 Mon - Sat: 10:00 AM - 8:00 PM</span>
+            </div>
+            <div class="flex gap-3">
+                <span>Follow Us:</span>
+                <a href="#" class="hover:text-blue-400">FB</a>
+                <a href="#" class="hover:text-blue-400">IG</a>
+                <a href="#" class="hover:text-blue-400">YT</a>
+            </div>
+        </div>
+        <nav class="bg-white border-b border-slate-200 px-4 md:px-12 py-4 flex justify-between items-center shadow-sm">
+            <div class="flex items-center gap-2 font-bold text-xl text-brandBlue">
+                <span class="text-2xl">📱</span> Nicksinfo<span class="text-xs text-slate-400 font-normal">.com</span>
+            </div>
+            <div class="hidden lg:flex gap-6 text-sm font-medium text-slate-600">
+                <a href="index.html" class="hover:text-brandBlue">Home</a>
+                <a href="repair-services.html" class="hover:text-brandBlue">Repair Services</a>
+                <a href="accessories.html" class="hover:text-brandBlue">Accessories</a>
+                <a href="protection-plan.html" class="hover:text-brandBlue">Protection Plan</a>
+                <a href="pickup-delivery.html" class="hover:text-brandBlue">Pickup & Delivery</a>
+                <a href="about-us.html" class="text-brandBlue border-b-2 border-brandBlue pb-1">About Us</a>
+                <a href="contact-us.html" class="hover:text-brandBlue">Contact Us</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="relative p-2 text-slate-600 hover:text-brandBlue">
+                    🛒
+                    <span class="absolute top-0 right-0 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-4 md:px-12 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+            <div class="inline-flex items-center gap-2 bg-blue-50 text-brandBlue px-3 py-1.5 rounded-full text-xs font-semibold mb-6">
+                ✨ OUR MISSION
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight mb-4">
+                Redefining Device Care.<br><span class="text-brandBlue">Building Lasting Trust.</span>
+            </h1>
+            <p class="text-slate-600 text-sm leading-relaxed max-w-xl mb-6">
+                At Nicksinfo, we believe that your digital devices are essential lifelines to your work, family, and memories. Our purpose is simple: to deliver fast, highly dependable hardware diagnostic services and premium security frameworks that give you continuous peace of mind.
+            </p>
+            <p class="text-slate-600 text-sm leading-relaxed max-w-xl mb-8">
+                What started as a specialized technical workshop has evolved into a comprehensive electronic ecosystem—combining expert certified micro-soldering, authentic hardware component provisioning, and affordable device insurance solutions under one digital roof.
+            </p>
+            
+            <div class="flex flex-wrap gap-4">
+                <button class="bg-brandBlue hover:bg-brandDarkBlue text-white font-medium text-xs px-6 py-3 rounded-lg shadow-lg transition">
+                    Explore Repair Services
+                </button>
+                <button class="border border-slate-300 text-slate-700 hover:bg-slate-100 font-medium text-xs px-6 py-3 rounded-lg transition">
+                    View Protection Plans
+                </button>
+            </div>
+        </div>
+
+        <div class="relative flex justify-center items-center py-10 lg:pl-10">
+            <div class="absolute w-72 h-72 bg-emerald-100 rounded-full filter blur-3xl opacity-40 top-10 right-10"></div>
+            <div class="grid grid-cols-2 gap-4 w-full max-w-md">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between h-40 transform translate-y-4">
+                    <span class="text-3xl">👨‍💻</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-sm">Expert Bench Work</h4>
+                        <p class="text-[11px] text-slate-400 mt-0.5">ESD-protected repair facilities.</p>
+                    </div>
+                </div>
+                <div class="bg-brandBlue text-white rounded-2xl p-6 shadow-md flex flex-col justify-between h-40">
+                    <span class="text-3xl">🛡️</span>
+                    <div>
+                        <h4 class="font-bold text-sm">Secured Capital</h4>
+                        <p class="text-[11px] opacity-80 mt-0.5">Comprehensive device warranty.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-900 text-white rounded-2xl p-6 shadow-md flex flex-col justify-between h-40 transform translate-y-4">
+                    <span class="text-3xl">💎</span>
+                    <div>
+                        <h4 class="font-bold text-sm">100% Sourced Originality</h4>
+                        <p class="text-[11px] opacity-70 mt-0.5">OEM logistics channels.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between h-40">
+                    <span class="text-3xl">🚚</span>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-sm">Seamless Handover</h4>
+                        <p class="text-[11px] text-slate-400 mt-0.5">Insured logistics execution.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-900 text-white py-12 border-t border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-3xl md:text-4xl font-extrabold text-brandGreen">50,000+</p>
+                <p class="text-xs text-slate-400 font-medium mt-1 uppercase tracking-wider">Devices Repaired</p>
+            </div>
+            <div>
+                <p class="text-3xl md:text-4xl font-extrabold text-brandGreen">12,000+</p>
+                <p class="text-xs text-slate-400 font-medium mt-1 uppercase tracking-wider">Active Protection Plans</p>
+            </div>
+            <div>
+                <p class="text-3xl md:text-4xl font-extrabold text-brandGreen">98.4%</p>
+                <p class="text-xs text-slate-400 font-medium mt-1 uppercase tracking-wider">Customer Satisfaction Score</p>
+            </div>
+            <div>
+                <p class="text-3xl md:text-4xl font-extrabold text-brandGreen">45+</p>
+                <p class="text-xs text-slate-400 font-medium mt-1 uppercase tracking-wider">Certified Technicians</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-2">The Pillars of Nicksinfo</h2>
+                <p class="text-slate-500 text-sm">The operating code that defines every diagnostic, repair, and customer interaction.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="border border-slate-200 p-6 rounded-2xl bg-slate-50/50 hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-blue-100 text-brandBlue rounded-xl flex items-center justify-center text-lg font-bold mb-4">🔍</div>
+                    <h3 class="font-bold text-sm text-slate-900 mb-2">Absolute Transparency</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">No hidden diagnostic platform charges, no unexpected supplementary bills. We analyze your device state, generate clear line-item estimates, and get explicit approval before replacing components.</p>
+                </div>
+                <div class="border border-slate-200 p-6 rounded-2xl bg-slate-50/50 hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-emerald-100 text-brandGreen rounded-xl flex items-center justify-center text-lg font-bold mb-4">⚙️</div>
+                    <h3 class="font-bold text-sm text-slate-900 mb-2">Uncompromising Quality</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">We refuse to cut corners with counterfeit screens or subpar grade-B batteries. Every component mounted onto your motherboard is double-checked via standard hardware verification routines.</p>
+                </div>
+                <div class="border border-slate-200 p-6 rounded-2xl bg-slate-50/50 hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-lg font-bold mb-4">🔒</div>
+                    <h3 class="font-bold text-sm text-slate-900 mb-2">Privacy Assurance</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Your smart device houses sensitive personal records. We enforce hardware-isolation frameworks during lab testing so your private folders and device credentials are completely protected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-slate-50 border-t border-b border-slate-100">
+        <div class="max-w-5xl mx-auto px-4 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+                <h3 class="text-2xl font-bold text-slate-900 mb-4">State-Of-The-Art Repair Facilities</h3>
+                <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                    Our central repair facilities utilize specialized equipment designed for micro-soldering, clean-room glass separation, and integrated board-level software programming. 
+                </p>
+                <ul class="space-y-2 text-xs text-slate-700 font-medium">
+                    <li class="flex items-center gap-2">🔹 ISO-Certified Class 100 Clean Desks for Display Refurbishment</li>
+                    <li class="flex items-center gap-2">🔹 High-Precision Thermal Imaging Cameras for Short-Circuit Extraction</li>
+                    <li class="flex items-center gap-2">🔹 Regulated DC Power Variable Stations to Protect Fragile IC Layers</li>
+                </ul>
+            </div>
+            <div class="lg:col-span-5 bg-gradient-to-br from-brandBlue to-brandDarkBlue text-white p-6 rounded-2xl shadow-xl">
+                <h4 class="font-bold text-sm mb-2">Our Quality Seal</h4>
+                <p class="text-[11px] opacity-80 leading-relaxed mb-4">
+                    Every repair completed under our roof undergoes a rigorous 24-point operational checklist—testing touch calibration, proximity sensors, camera focusing modules, and charging currents before packing.
+                </p>
+                <div class="inline-block bg-white/20 px-3 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider">
+                    24-Point Verified Secure
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-100 py-8 border-t border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">🛡️</span>
+                <span class="font-bold text-xs text-slate-800">100% Genuine Parts</span>
+                <span class="text-[10px] text-slate-400">We use original parts only.</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">👨‍💻</span>
+                <span class="font-bold text-xs text-slate-800">Expert Technicians</span>
+                <span class="text-[10px] text-slate-400">Trained & experienced.</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">⚡</span>
+                <span class="font-bold text-xs text-slate-800">Quick Service</span>
+                <span class="text-[10px] text-slate-400">Most repairs within 1-2 hours.</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">👥</span>
+                <span class="font-bold text-xs text-slate-800">Trusted by Thousands</span>
+                <span class="text-[10px] text-slate-400">Thousands of happy clients.</span>
+            </div>
+            <div class="flex flex-col items-center col-span-2 md:col-span-1">
+                <span class="text-2xl mb-1">🔒</span>
+                <span class="font-bold text-xs text-slate-800">Secure & Reliable</span>
+                <span class="text-[10px] text-slate-400">Your data & device are safe.</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-4 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+            © 2026 Nicksinfo.com. All Rights Reserved.
+        </div>
+        <div class="flex gap-4">
+            <a href="privacy-policy.html" class="hover:text-white">Privacy Policy</a>
+            <span class="text-slate-700">|</span>
+            <a href="terms-and-conditions.html" class="hover:text-white">Terms & Conditions</a>
+            <span class="text-slate-700">|</span>
+            <a href="refund-policy.html" class="hover:text-white">Refund Policy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
