@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicksinfo - Pickup & Delivery Repair Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#004aad',
+                        brandDarkBlue: '#00337c',
+                        brandGreen: '#10b981',
+                        brandLightGreen: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <header class="w-full">
+        <div class="bg-slate-900 text-white text-xs py-2 px-4 md:px-12 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                <span class="flex items-center gap-1">📞 +91 98765 43210</span>
+                <span class="flex items-center gap-1">✉️ support@nicksinfo.com</span>
+                <span class="flex items-center gap-1">🕒 Mon - Sat: 10:00 AM - 8:00 PM</span>
+            </div>
+            <div class="flex gap-3">
+                <span>Follow Us:</span>
+                <a href="#" class="hover:text-blue-400">FB</a>
+                <a href="#" class="hover:text-blue-400">IG</a>
+                <a href="#" class="hover:text-blue-400">YT</a>
+            </div>
+        </div>
+        <nav class="bg-white border-b border-slate-200 px-4 md:px-12 py-4 flex justify-between items-center shadow-sm">
+            <div class="flex items-center gap-2 font-bold text-xl text-brandBlue">
+                <span class="text-2xl">📱</span> Nicksinfo<span class="text-xs text-slate-400 font-normal">.com</span>
+            </div>
+            <div class="hidden lg:flex gap-6 text-sm font-medium text-slate-600">
+                <a href="index.html" class="hover:text-brandBlue">Home</a>
+                <a href="repair-services.html" class="hover:text-brandBlue">Repair Services</a>
+                <a href="accessories.html" class="hover:text-brandBlue">Accessories</a>
+                <a href="protection-plan.html" class="hover:text-brandBlue">Protection Plan</a>
+                <a href="pickup-delivery.html" class="text-brandBlue border-b-2 border-brandBlue pb-1">Pickup & Delivery</a>
+                <a href="about-us.html" class="hover:text-brandBlue">About Us</a>
+                <a href="contact-us.html" class="hover:text-brandBlue">Contact Us</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="relative p-2 text-slate-600 hover:text-brandBlue">
+                    🛒
+                    <span class="absolute top-0 right-0 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-4 md:px-12 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <div class="lg:col-span-6 xl:col-span-7 lg:sticky lg:top-6">
+            <div class="inline-flex items-center gap-2 bg-emerald-50 text-brandGreen px-3 py-1.5 rounded-full text-xs font-semibold mb-6">
+                🚀 CONVENIENT & DOORSTEP
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight mb-4">
+                Don't Step Out.<br>We'll Pick Up & <span class="text-brandBlue">Repair It.</span>
+            </h1>
+            <p class="text-slate-600 max-w-lg mb-8">
+                Get your smartphone or laptop repaired without interrupting your routine. Safe transit, expert diagnostics, and rapid doorstep return delivery.
+            </p>
+
+            <div class="bg-blue-50 border border-blue-100 rounded-xl p-4 flex items-start gap-3 max-w-xl mb-8">
+                <span class="text-2xl mt-0.5">🛡️</span>
+                <div>
+                    <h4 class="font-bold text-xs text-brandDarkBlue uppercase tracking-wider">Protection Plan User?</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Pickup and delivery charges are 100% free if you hold an active <strong>Standard</strong> or <strong>Premium Plan</strong>.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3">
+                    <span class="text-lg bg-slate-100 p-2 rounded-lg text-brandBlue">📦</span>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-800">Secure Tamper-Proof Box</h4>
+                        <p class="text-[11px] text-slate-400">Packed safely right at your gate.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="text-lg bg-slate-100 p-2 rounded-lg text-brandBlue">🕒</span>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-800">Same-Day Pickup</h4>
+                        <p class="text-[11px] text-slate-400">Book before 2 PM for swift pickup.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-6 xl:col-span-5 bg-white border border-slate-200 rounded-2xl shadow-xl p-6 md:p-8 relative">
+            <h3 class="text-lg font-bold text-slate-900 mb-1">Schedule Your Pickup</h3>
+            <p class="text-xs text-slate-400 mb-6">Fill in details to assign a logistics executive.</p>
+            
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1.5">Device Type</label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <label class="border-2 border-brandBlue bg-blue-50/50 rounded-lg p-2 flex flex-col items-center justify-center text-center cursor-pointer">
+                            <input type="radio" name="device" class="sr-only" checked>
+                            <span class="text-xl">📱</span>
+                            <span class="text-[10px] font-bold mt-1 text-brandBlue">Smartphone</span>
+                        </label>
+                        <label class="border border-slate-200 rounded-lg p-2 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-slate-50">
+                            <input type="radio" name="device" class="sr-only">
+                            <span class="text-xl">💻</span>
+                            <span class="text-[10px] font-medium mt-1">Laptop</span>
+                        </label>
+                        <label class="border border-slate-200 rounded-lg p-2 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-slate-50">
+                            <input type="radio" name="device" class="sr-only">
+                            <span class="text-xl">⌚</span>
+                            <span class="text-[10px] font-medium mt-1">Smartwatch</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Brand & Model</label>
+                        <input type="text" placeholder="e.g. iPhone 14 Pro" class="w-full border border-slate-200 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-brandBlue">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Issue Description</label>
+                        <select class="w-full border border-slate-200 rounded-lg px-3 py-2 text-xs bg-white focus:outline-none focus:border-brandBlue">
+                            <option>Screen Broken</option>
+                            <option>Battery Draining Fast</option>
+                            <option>Charging Port Issue</option>
+                            <option>Liquid/Water Damage</option>
+                            <option>Software/Boot Loop</option>
+                        </select>
+                    </div>
+                </div>
+
+                <hr class="border-slate-100 my-2">
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Full Name</label>
+                    <input type="text" placeholder="Enter your name" class="w-full border border-slate-200 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-brandBlue">
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Contact Number</label>
+                        <input type="tel" placeholder="10 digit mobile" class="w-full border border-slate-200 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-brandBlue">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Pincode</label>
+                        <input type="text" placeholder="Service Pincode" class="w-full border border-slate-200 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-brandBlue">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Pickup Address</label>
+                    <textarea rows="2" placeholder="Flat/House No, Building, Street Name" class="w-full border border-slate-200 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-brandBlue"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-brandBlue hover:bg-brandDarkBlue text-white font-semibold text-xs py-3 rounded-lg shadow-md transition uppercase tracking-wider mt-2">
+                    Request Pickup Agent 🚚
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="bg-white py-16 border-t border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 md:px-12 text-center">
+            <h2 class="text-3xl font-bold text-slate-900 mb-2">The 4-Step Secure Transit Flow</h2>
+            <p class="text-slate-500 mb-12 text-sm">Transparent processing from your home to our workspace.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <div class="flex flex-col items-center bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <div class="w-10 h-10 bg-brandBlue text-white rounded-full flex items-center justify-center font-bold text-sm mb-4">1</div>
+                    <h3 class="font-bold text-sm mb-1 text-slate-800">Schedule Request</h3>
+                    <p class="text-xs text-slate-500 max-w-xs">Fill out the quick doorstep coordination form above.</p>
+                </div>
+                <div class="flex flex-col items-center bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <div class="w-10 h-10 bg-brandBlue text-white rounded-full flex items-center justify-center font-bold text-sm mb-4">2</div>
+                    <h3 class="font-bold text-sm mb-1 text-slate-800">Safe Sealed Packaging</h3>
+                    <p class="text-xs text-slate-500 max-w-xs">Agent verifies IMEI number and seals your phone in a secure pouch.</p>
+                </div>
+                <div class="flex flex-col items-center bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <div class="w-10 h-10 bg-brandBlue text-white rounded-full flex items-center justify-center font-bold text-sm mb-4">3</div>
+                    <h3 class="font-bold text-sm mb-1 text-slate-800">Expert Diagnosis</h3>
+                    <p class="text-xs text-slate-500 max-w-xs">Device is tested at our hub. Estimated cost sent via SMS/WhatsApp.</p>
+                </div>
+                <div class="flex flex-col items-center bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <div class="w-10 h-10 bg-brandGreen text-white rounded-full flex items-center justify-center font-bold text-sm mb-4">4</div>
+                    <h3 class="font-bold text-sm mb-1 text-slate-800">Doorstep Handover</h3>
+                    <p class="text-xs text-slate-500 max-w-xs">Your perfectly repaired device is delivered back safely.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 md:px-12 text-center mb-10">
+            <h2 class="text-2xl font-bold text-slate-900">Your Device Data & Safety Protocols</h2>
+            <p class="text-xs text-slate-400 mt-1">We treat your assets with strict professional security standards.</p>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-4 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm flex items-start gap-4">
+                <span class="text-2xl p-2 bg-blue-50 rounded-lg text-brandBlue">🔒</span>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-800 mb-1">Zero Data Access Protocol</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Our technicians strictly test hardware channels. Your personal files, images, and credentials stay locked and untampered with.</p>
+                </div>
+            </div>
+            <div class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm flex items-start gap-4">
+                <span class="text-2xl p-2 bg-blue-50 rounded-lg text-brandBlue">📍</span>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-800 mb-1">Real-time Stage Tracking</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Receive status alerts from our backend engine whenever your phone transitions from logistics transit to technical repair desks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-t border-slate-100">
+        <div class="max-w-4xl mx-auto px-4 md:px-12">
+            <h2 class="text-2xl font-bold text-center text-slate-900 mb-8">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4 text-xs">
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h4 class="font-bold text-slate-800 mb-1">How much does pickup & delivery cost?</h4>
+                    <p class="text-slate-500">It is free for users with active Protection Plans (Standard/Premium). For general out-of-warranty standard repairs, a minimal round-trip transit fee of ₹149 applies.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h4 class="font-bold text-slate-800 mb-1">Do I need to hand over my SIM card or chargers?</h4>
+                    <p class="text-slate-500">No. Please remove your SIM cards and external memory storage chips before handing your phone over to the agent. Accessories are not required unless the issue relates directly to charging channels.</p>
+                </div>
+                <div class="border border-slate-200 rounded-xl p-4">
+                    <h4 class="font-bold text-slate-800 mb-1">How long does the entire repair process take?</h4>
+                    <p class="text-slate-500">Most screen or battery standard modules are resolved within 24-48 hours from the time of pickup, subject to parts availability at our core service warehouse.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-100 py-8 border-t border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">🛡️</span>
+                <span class="font-bold text-xs text-slate-800">100% Genuine Parts</span>
+                <span class="text-[10px] text-slate-400">We use original parts only.</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">👨‍💻</span>
+                <span class="font-bold text-xs text-slate-800">Expert Technicians</span>
+                <span class="text-[10px] text-slate-400">Trained & experienced.</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">⚡</span>
+                <span class="font-bold text-xs text-slate-800">Quick Service</span>
+                <span class="text-[10px] text-slate-400">Most repairs within 1-2 hours.</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">👥</span>
+                <span class="font-bold text-xs text-slate-800">Trusted by Thousands</span>
+                <span class="text-[10px] text-slate-400">Thousands of happy clients.</span>
+            </div>
+            <div class="flex flex-col items-center col-span-2 md:col-span-1">
+                <span class="text-2xl mb-1">🔒</span>
+                <span class="font-bold text-xs text-slate-800">Secure & Reliable</span>
+                <span class="text-[10px] text-slate-400">Your data & device are safe.</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-4 md:px-12 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+            © 2026 Nicksinfo.com. All Rights Reserved.
+        </div>
+        <div class="flex gap-4">
+            <a href="privacy-policy.html" class="hover:text-white">Privacy Policy</a>
+            <span class="text-slate-700">|</span>
+            <a href="terms-and-conditions.html" class="hover:text-white">Terms & Conditions</a>
+            <span class="text-slate-700">|</span>
+            <a href="refund-policy.html" class="hover:text-white">Refund Policy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
